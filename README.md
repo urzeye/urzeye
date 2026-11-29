@@ -22,7 +22,7 @@
         Backend developer, primarily <b>Java</b>, also working across <b>TypeScript, Go &amp; React/Vue</b> — shipping full-stack products with AI workflows.
       </p>
       <ul>
-        <li>🚀 Building <a href="https://github.com/urzeye/ophel"><b>Ophel</b></a> (1k+ ⭐) — taming chaotic AI chats (<a href="https://ophel.app">ophel.app</a>)</li>
+        <li>🚀 Building <a href="https://github.com/urzeye/ophel"><b>Ophel</b></a> — taming chaotic AI chats (<a href="https://ophel.app">ophel.app</a>)</li>
         <li>🛠️ Shipping terminal tools &amp; handy browser scripts on the side</li>
         <li>🌱 Interested in cloud native, LLM applications &amp; agents</li>
         <li>📍 Based in Beijing · Architecture → Tech</li>
@@ -53,9 +53,9 @@
 
 | Project | Stars | Description |
 |:---|:---:|:---|
-| [**urzeye/ophel**](https://github.com/urzeye/ophel) | [![Stars](https://img.shields.io/github/stars/urzeye/ophel?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/ophel) | Turn AI conversations into organized, reusable workflows across major AI platforms · [ophel.app](https://ophel.app) |
-| [**urzeye/tampermonkey-scripts**](https://github.com/urzeye/tampermonkey-scripts) | [![Stars](https://img.shields.io/github/stars/urzeye/tampermonkey-scripts?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/tampermonkey-scripts) | Practical browser userscripts for AI chat enhancement & daily workflows |
-| [**urzeye/lazyssh**](https://github.com/urzeye/lazyssh) | [![Stars](https://img.shields.io/github/stars/urzeye/lazyssh?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/lazyssh) | Keyboard-driven SSH manager TUI in Go with recursive `Include` & atomic backups |
+| [**ophel**](https://github.com/urzeye/ophel) | [![Stars](https://img.shields.io/github/stars/urzeye/ophel?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/ophel) | Turn AI conversations into organized, reusable workflows across major AI platforms · [ophel.app](https://ophel.app) |
+| [**tampermonkey-scripts**](https://github.com/urzeye/tampermonkey-scripts) | [![Stars](https://img.shields.io/github/stars/urzeye/tampermonkey-scripts?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/tampermonkey-scripts) | Practical browser userscripts for AI chat enhancement & daily workflows |
+| [**lazyssh**](https://github.com/urzeye/lazyssh) | [![Stars](https://img.shields.io/github/stars/urzeye/lazyssh?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/lazyssh) | Keyboard-driven SSH manager TUI in Go with recursive `Include` & atomic backups |
 
 ### 🛠️ Tech Stack
 
@@ -108,7 +108,7 @@
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://x.com/urzeyeVirgo">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
   </a>
   <a href="mailto:igodu.love@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
