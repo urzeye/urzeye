@@ -53,8 +53,8 @@
 
 | Project | Stars | Description |
 |:---|:---:|:---|
-| [**ophel**](https://github.com/urzeye/ophel) | [![Stars](https://img.shields.io/github/stars/urzeye/ophel?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/ophel) | Turn AI conversations into organized, reusable workflows across major AI platforms · [ophel.app](https://ophel.app) |
-| [**tampermonkey-scripts**](https://github.com/urzeye/tampermonkey-scripts) | [![Stars](https://img.shields.io/github/stars/urzeye/tampermonkey-scripts?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/tampermonkey-scripts) | Practical browser userscripts for AI chat enhancement & daily workflows |
+| [**ophel**](https://github.com/urzeye/ophel) | [![Stars](https://img.shields.io/github/stars/urzeye/ophel?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/ophel) | Turn AI conversations into organized, reusable workflows across major AI platforms |
+| [**tampermonkey&#8209;scripts**](https://github.com/urzeye/tampermonkey-scripts) | [![Stars](https://img.shields.io/github/stars/urzeye/tampermonkey-scripts?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/tampermonkey-scripts) | Practical browser userscripts for AI chat enhancement & daily workflows |
 | [**lazyssh**](https://github.com/urzeye/lazyssh) | [![Stars](https://img.shields.io/github/stars/urzeye/lazyssh?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/lazyssh) | Keyboard-driven SSH manager TUI in Go with recursive `Include` & atomic backups |
 
 ### 🛠️ Tech Stack

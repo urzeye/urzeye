@@ -53,8 +53,8 @@
 
 | 项目 | Stars | 简介 |
 |:---|:---:|:---|
-| [**ophel**](https://github.com/urzeye/ophel) | [![Stars](https://img.shields.io/github/stars/urzeye/ophel?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/ophel) | 把主流平台的 AI 对话转化为可组织、可复用的工作流 · [ophel.app](https://ophel.app) |
-| [**tampermonkey-scripts**](https://github.com/urzeye/tampermonkey-scripts) | [![Stars](https://img.shields.io/github/stars/urzeye/tampermonkey-scripts?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/tampermonkey-scripts) | 实用油猴脚本集：AI 对话增强与日常效率/摸鱼工具 |
+| [**ophel**](https://github.com/urzeye/ophel) | [![Stars](https://img.shields.io/github/stars/urzeye/ophel?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/ophel) | 把主流平台的 AI 对话转化为可组织、可复用的工作流 |
+| [**tampermonkey&#8209;scripts**](https://github.com/urzeye/tampermonkey-scripts) | [![Stars](https://img.shields.io/github/stars/urzeye/tampermonkey-scripts?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/tampermonkey-scripts) | 实用油猴脚本集：AI 对话增强与日常效率/摸鱼工具 |
 | [**lazyssh**](https://github.com/urzeye/lazyssh) | [![Stars](https://img.shields.io/github/stars/urzeye/lazyssh?style=flat-square&color=F1E05A&label=%E2%AD%90)](https://github.com/urzeye/lazyssh) | Go 编写的键盘驱动 SSH 配置管理 TUI，支持递归 `Include` 与原子备份 |
 
 ### 🛠️ 技术栈
