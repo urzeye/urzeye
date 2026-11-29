@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+urzeye+%F0%9F%91%8B;Creator+of+Ophel+%C2%B7+Building+AI+workflows+%26+dev+tools;Java+Core+%C2%B7+Full-Stack+Builder+with+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+urzeye+%F0%9F%91%8B;Building+AI+workflows+%26+developer+tools;Java+Core+%C2%B7+Full-Stack+Builder+%C2%B7+Open+Source" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -7,7 +7,6 @@
 </p>
 
 <div align="center">
-  <a href="https://ophel.app"><img src="https://img.shields.io/badge/Ophel-ophel.app-2F80ED?style=flat-square" alt="Ophel Atlas" /></a>
   <a href="https://github.com/urzeye?tab=followers"><img src="https://img.shields.io/github/followers/urzeye?label=Followers&style=flat-square&color=2F80ED" alt="GitHub Followers" /></a>
   <a href="https://github.com/urzeye?tab=repositories"><img src="https://img.shields.io/github/stars/urzeye?label=Stars&style=flat-square&color=F1E05A" alt="GitHub Stars" /></a>
   <img src="https://komarev.com/ghpvc/?username=urzeye&label=Views&color=2F80ED&style=flat-square" alt="Profile Views" />
@@ -20,13 +19,14 @@
     <td width="44%" valign="top" align="left">
       <h3>👨‍💻 About Me</h3>
       <p>
-        <b>Java</b> by trade, full-stack by <b>AI</b> — mostly pressing Enter while agents do the heavy lifting.
+        Backend developer, primarily <b>Java</b>, also working across <b>TypeScript, Go &amp; React/Vue</b> — shipping full-stack products with AI workflows.
       </p>
       <ul>
         <li>🚀 Building <a href="https://github.com/urzeye/ophel"><b>Ophel</b></a> (1k+ ⭐) — taming chaotic AI chats (<a href="https://ophel.app">ophel.app</a>)</li>
         <li>🛠️ Shipping terminal tools &amp; handy browser scripts on the side</li>
         <li>🌱 Interested in cloud native, LLM applications &amp; agents</li>
         <li>📍 Based in Beijing · Architecture → Tech</li>
+        <li>💬 Open to tech chat, open source, or referrals</li>
       </ul>
     </td>
     <td width="56%" valign="middle" align="center">
@@ -61,9 +61,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,ts,js,react,vue,go,python,rust,linux,docker,kubernetes,redis,mysql,git,vscode,idea&perline=16&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,ts,js,react,vue,go,python,rust,linux,docker,kubernetes,redis,mysql,git,vscode,idea&perline=16&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,ts,js,react,vue,go,python,rust,linux,docker,kubernetes,redis,mysql,git,vscode,idea&perline=16&theme=light" alt="Tech Stack" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=light" alt="Tech Stack" />
   </picture>
 </div>
 
@@ -104,9 +104,6 @@
 ### 🤝 Contact & Connect
 
 <div align="center">
-  <a href="https://ophel.app">
-    <img src="https://img.shields.io/badge/Ophel-2F80ED?style=for-the-badge&logoColor=white" alt="Ophel" />
-  </a>
   <a href="https://github.com/urzeye">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>

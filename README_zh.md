@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+urzeye+%F0%9F%91%8B;Ophel+%E4%BD%9C%E8%80%85+%C2%B7+%E4%B8%93%E6%B3%A8+AI+%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7;%E6%B7%B1%E8%80%95+Java+%E5%90%8E%E7%AB%AF+%C2%B7+%E5%80%9F%E5%8A%A9+AI+%E7%8E%A9%E8%BD%AC%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=700&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+urzeye+%F0%9F%91%8B;%E4%B8%93%E6%B3%A8+AI+%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8E%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7;%E6%B7%B1%E8%80%95+Java+%E5%90%8E%E7%AB%AF+%C2%B7+%E5%85%A8%E6%A0%88%E6%9E%84%E5%BB%BA+%C2%B7+%E5%BC%80%E6%BA%90%E7%88%B1%E5%A5%BD%E8%80%85" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -7,7 +7,6 @@
 </p>
 
 <div align="center">
-  <a href="https://ophel.app"><img src="https://img.shields.io/badge/Ophel-ophel.app-2F80ED?style=flat-square" alt="Ophel Atlas" /></a>
   <a href="https://github.com/urzeye?tab=followers"><img src="https://img.shields.io/github/followers/urzeye?label=Followers&style=flat-square&color=2F80ED" alt="GitHub Followers" /></a>
   <a href="https://github.com/urzeye?tab=repositories"><img src="https://img.shields.io/github/stars/urzeye?label=Stars&style=flat-square&color=F1E05A" alt="GitHub Stars" /></a>
   <img src="https://komarev.com/ghpvc/?username=urzeye&label=Views&color=2F80ED&style=flat-square" alt="Profile Views" />
@@ -20,13 +19,14 @@
     <td width="44%" valign="top" align="left">
       <h3>👨‍💻 关于我</h3>
       <p>
-        主职写 <b>Java</b>，全栈靠 <b>AI</b> —— 严正声明，大部分活是 Agent 干的，我主要负责按回车。
+        主力 <b>Java</b> 的后端开发者，同时涉猎 <b>TypeScript / Go / React &amp; Vue</b>，善用 AI 工作流独立交付全栈产品。
       </p>
       <ul>
         <li>🚀 正在折腾 <a href="https://github.com/urzeye/ophel"><b>Ophel</b></a>（1k+ ⭐）—— 专治各种乱糟糟的 AI 对话（<a href="https://ophel.app">ophel.app</a>）</li>
         <li>🛠️ 顺手造点终端小工具、油猴脚本和 AI 自动化玩具</li>
         <li>🌱 关注云原生、LLM 应用与 AI Agent</li>
         <li>📍 常驻北京 · 建筑 → 技术</li>
+        <li>💬 欢迎技术交流、开源合作或内推机会</li>
       </ul>
     </td>
     <td width="56%" valign="middle" align="center">
@@ -61,9 +61,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,ts,js,react,vue,go,python,rust,linux,docker,kubernetes,redis,mysql,git,vscode,idea&perline=16&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,ts,js,react,vue,go,python,rust,linux,docker,kubernetes,redis,mysql,git,vscode,idea&perline=16&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java,ts,js,react,vue,go,python,rust,linux,docker,kubernetes,redis,mysql,git,vscode,idea&perline=16&theme=light" alt="技术栈" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=light" alt="技术栈" />
   </picture>
 </div>
 
@@ -104,9 +104,6 @@
 ### 🤝 联系与交流
 
 <div align="center">
-  <a href="https://ophel.app">
-    <img src="https://img.shields.io/badge/Ophel-2F80ED?style=for-the-badge&logoColor=white" alt="Ophel" />
-  </a>
   <a href="https://github.com/urzeye">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
