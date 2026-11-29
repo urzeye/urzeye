@@ -61,9 +61,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=light" />
-    <img src="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=16&theme=light" alt="技术栈" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=15&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=15&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java%2Cts%2Creact%2Cvue%2Cgo%2Cpython%2Crust%2Clinux%2Cdocker%2Ckubernetes%2Credis%2Cmysql%2Cgit%2Cvscode%2Cidea&perline=15&theme=light" alt="技术栈" />
   </picture>
 </div>
 
