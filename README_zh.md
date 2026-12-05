@@ -80,13 +80,13 @@
 ### 🌟 开源贡献
 
 <!-- PR_START -->
-> 📊 累计向 **6 个外部开源项目** 贡献了 **27 个已合并 PR**（不含列表收录类 PR）。
+> 📊 累计向 **6 个外部开源项目** 贡献了 **34 个已合并 PR**（不含列表收录类 PR）。
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.1k | [fix(auth): recover from setup status timeouts](https://github.com/bytedance/deer-flow/pull/4371) *（另有 1 个 PR）* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.2k | [fix(dingtalk): load TLS trust and multipart media types...](https://github.com/bytedance/deer-flow/pull/8898) *（另有 2 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 886 | [fix(desktop): preserve diff and discussion drafts and q...](https://github.com/flyhero/antumi/pull/236) *（另有 16 个 PR）* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 934 | [feat(desktop): locate inspector to-dos in chat](https://github.com/flyhero/antumi/pull/271) *（另有 22 个 PR）* |
 | [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 612 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 
 <details>
