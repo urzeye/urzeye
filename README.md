@@ -80,13 +80,13 @@
 ### 🌟 Notable Open Source Contributions
 
 <!-- PR_START -->
-> 📊 Contributed **34 merged pull requests** across **6 open-source repositories** (code & docs).
+> 📊 Contributed **36 merged pull requests** across **6 open-source repositories** (code & docs).
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.2k | [fix(dingtalk): load TLS trust and multipart media types...](https://github.com/bytedance/deer-flow/pull/8898) *(+2 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 934 | [feat(desktop): locate inspector to-dos in chat](https://github.com/flyhero/antumi/pull/271) *(+22 more)* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 967 | [feat(desktop): step between files in diff view header](https://github.com/flyhero/antumi/pull/291) *(+24 more)* |
 | [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 612 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 
 <details>
