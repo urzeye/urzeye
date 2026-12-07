@@ -80,20 +80,21 @@
 ### 🌟 Notable Open Source Contributions
 
 <!-- PR_START -->
-> 📊 Contributed **36 merged pull requests** across **6 open-source repositories** (code & docs).
+> 📊 Contributed **45 merged pull requests** across **7 open-source repositories** (code & docs).
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.2k | [fix(dingtalk): load TLS trust and multipart media types...](https://github.com/bytedance/deer-flow/pull/8898) *(+2 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.0k | [editor: Advance past replaced text in replace and guard...](https://github.com/longbridge/nsh/pull/4779) *(+6 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 967 | [feat(desktop): step between files in diff view header](https://github.com/flyhero/antumi/pull/291) *(+24 more)* |
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 612 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.0k | [feat(desktop): recall sent messages with Up and Down ar...](https://github.com/flyhero/antumi/pull/306) *(+26 more)* |
 
 <details>
-<summary>More open-source contributions (+2 more)</summary>
+<summary>More open-source contributions (+3 more)</summary>
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 612 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 | [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 591 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 

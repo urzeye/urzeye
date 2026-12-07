@@ -80,20 +80,21 @@
 ### 🌟 开源贡献
 
 <!-- PR_START -->
-> 📊 累计向 **6 个外部开源项目** 贡献了 **36 个已合并 PR**（不含列表收录类 PR）。
+> 📊 累计向 **7 个外部开源项目** 贡献了 **45 个已合并 PR**（不含列表收录类 PR）。
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.2k | [fix(dingtalk): load TLS trust and multipart media types...](https://github.com/bytedance/deer-flow/pull/8898) *（另有 2 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.0k | [editor: Advance past replaced text in replace and guard...](https://github.com/longbridge/nsh/pull/4779) *（另有 6 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 967 | [feat(desktop): step between files in diff view header](https://github.com/flyhero/antumi/pull/291) *（另有 24 个 PR）* |
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 612 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.0k | [feat(desktop): recall sent messages with Up and Down ar...](https://github.com/flyhero/antumi/pull/306) *（另有 26 个 PR）* |
 
 <details>
-<summary>查看更多外部贡献（+2 个项目）</summary>
+<summary>查看更多外部贡献（+3 个项目）</summary>
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 612 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 | [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 591 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 
