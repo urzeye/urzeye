@@ -80,14 +80,14 @@
 ### 🌟 开源贡献
 
 <!-- PR_START -->
-> 📊 累计向 **7 个外部开源项目** 贡献了 **67 个已合并 PR**（不含列表收录类 PR）。
+> 📊 累计向 **7 个外部开源项目** 贡献了 **86 个已合并 PR**（不含列表收录类 PR）。
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.3k | [fix(wechat): load TLS trust and media types off the eve...](https://github.com/bytedance/deer-flow/pull/9057) *（另有 3 个 PR）* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.2k | [rich_editor: Skip empty mark delimiters for whitespace-...](https://github.com/longbridge/nsh/pull/4996) *（另有 21 个 PR）* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.3k | [fix(gateway): load provisioner probe TLS context off th...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.3k | [macos: Match Backspace menu shortcuts using NSDeleteCha...](https://github.com/longbridge/nsh/pull/5234) *（另有 34 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.1k | [fix(desktop): relaunch macOS updated bundle via LaunchS...](https://github.com/flyhero/antumi/pull/380) *（另有 32 个 PR）* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.1k | [fix(desktop): ignore stage state items when paging to l...](https://github.com/flyhero/antumi/pull/400) *（另有 37 个 PR）* |
 
 <details>
 <summary>查看更多外部贡献（+3 个项目）</summary>

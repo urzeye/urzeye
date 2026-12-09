@@ -80,14 +80,14 @@
 ### 🌟 Notable Open Source Contributions
 
 <!-- PR_START -->
-> 📊 Contributed **67 merged pull requests** across **7 open-source repositories** (code & docs).
+> 📊 Contributed **86 merged pull requests** across **7 open-source repositories** (code & docs).
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.3k | [fix(wechat): load TLS trust and media types off the eve...](https://github.com/bytedance/deer-flow/pull/9057) *(+3 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.2k | [rich_editor: Skip empty mark delimiters for whitespace-...](https://github.com/longbridge/nsh/pull/4996) *(+21 more)* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.3k | [fix(gateway): load provisioner probe TLS context off th...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.3k | [macos: Match Backspace menu shortcuts using NSDeleteCha...](https://github.com/longbridge/nsh/pull/5234) *(+34 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.1k | [fix(desktop): relaunch macOS updated bundle via LaunchS...](https://github.com/flyhero/antumi/pull/380) *(+32 more)* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.1k | [fix(desktop): ignore stage state items when paging to l...](https://github.com/flyhero/antumi/pull/400) *(+37 more)* |
 
 <details>
 <summary>More open-source contributions (+3 more)</summary>
