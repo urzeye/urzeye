@@ -150,6 +150,20 @@ def format_stars(star_count: int) -> str:
     return f"⭐ {star_count}"
 
 
+def truncate_title(title: str, max_len: int = 58) -> str:
+    """Truncate a PR title cleanly on word boundaries when possible."""
+    title = title.strip()
+    if len(title) <= max_len:
+        return title
+    limit = max_len - 3
+    cut = title[:limit]
+    if title[limit:limit + 1] not in ("", " "):
+        last_space = cut.rfind(" ")
+        if last_space >= limit // 2:
+            cut = cut[:last_space]
+    return cut.rstrip(" ,;:-/(") + "..."
+
+
 def render_table_rows(repos: list[dict], lang: str) -> list[str]:
     """Render Markdown table rows for a list of repository groups."""
     rows = []
@@ -158,9 +172,7 @@ def render_table_rows(repos: list[dict], lang: str) -> list[str]:
         stars_str = format_stars(repo_info["stars"])
         prs = repo_info["prs"]
         latest_pr = prs[0]
-        title = latest_pr["title"].strip()
-        if len(title) > 58:
-            title = title[:55] + "..."
+        title = truncate_title(latest_pr["title"])
         url = latest_pr["url"]
 
         pr_count = len(prs)
