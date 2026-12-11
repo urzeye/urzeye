@@ -219,11 +219,11 @@ def generate_markdown(all_external_prs: list[dict], lang: str = "en") -> str:
     lines = []
     if lang == "zh":
         lines.append(
-            f"> 📊 累计向 **{meaningful_repo_count} 个外部开源项目** 贡献了 **{meaningful_pr_count} 个已合并 PR**（不含列表收录类 PR）。"
+            f"> 📊 累计向 **{meaningful_repo_count} 个外部开源项目** 贡献了 **{meaningful_pr_count} 个已合并 PR**。"
         )
     else:
         lines.append(
-            f"> 📊 Contributed **{meaningful_pr_count} merged pull requests** across **{meaningful_repo_count} open-source repositories** (code & docs)."
+            f"> 📊 Contributed **{meaningful_pr_count} merged pull requests** across **{meaningful_repo_count} open-source repositories**."
         )
     lines.append("")
 
