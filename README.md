@@ -21,7 +21,15 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-urzeye.vercel.app/api?username=urzeye&show_icons=true&include_all_commits=true&theme=github_dark&title_color=3FB950&icon_color=3FB950&ring_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=30363D&locale=en" />
       <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-urzeye.vercel.app/api?username=urzeye&show_icons=true&include_all_commits=true&theme=default&title_color=1A7F37&icon_color=2DA44E&ring_color=2DA44E&text_color=24292F&bg_color=FFFFFF&border_color=E1E4E8&locale=en" />
-      <img src="https://github-readme-stats-urzeye.vercel.app/api?username=urzeye&show_icons=true&include_all_commits=true&theme=default&title_color=1A7F37&icon_color=2DA44E&ring_color=2DA44E&text_color=24292F&bg_color=FFFFFF&border_color=E1E4E8&locale=en" width="440" alt="GitHub Stats" />
+      <img src="https://github-readme-stats-urzeye.vercel.app/api?username=urzeye&show_icons=true&include_all_commits=true&theme=default&title_color=1A7F37&icon_color=2DA44E&ring_color=2DA44E&text_color=24292F&bg_color=FFFFFF&border_color=E1E4E8&locale=en" height="175" alt="GitHub Stats" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://github.com/urzeye">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-urzeye.vercel.app/api/top-langs/?username=urzeye&layout=compact&hide=css%2Chtml&langs_count=6&card_width=320&theme=github_dark&title_color=3FB950&text_color=C9D1D9&bg_color=0D1117&border_color=30363D&locale=en" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-urzeye.vercel.app/api/top-langs/?username=urzeye&layout=compact&hide=css%2Chtml&langs_count=6&card_width=320&theme=default&title_color=1A7F37&text_color=24292F&bg_color=FFFFFF&border_color=E1E4E8&locale=en" />
+      <img src="https://github-readme-stats-urzeye.vercel.app/api/top-langs/?username=urzeye&layout=compact&hide=css%2Chtml&langs_count=6&card_width=320&theme=default&title_color=1A7F37&text_color=24292F&bg_color=FFFFFF&border_color=E1E4E8&locale=en" height="175" alt="Top Languages" />
     </picture>
   </a>
 </p>
