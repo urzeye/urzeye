@@ -150,6 +150,20 @@ def format_stars(star_count: int) -> str:
     return f"⭐ {star_count}"
 
 
+def truncate_title(title: str, max_len: int = 58) -> str:
+    """Truncate a PR title cleanly on word boundaries when possible."""
+    title = title.strip()
+    if len(title) <= max_len:
+        return title
+    limit = max_len - 3
+    cut = title[:limit]
+    if title[limit:limit + 1] not in ("", " "):
+        last_space = cut.rfind(" ")
+        if last_space >= limit // 2:
+            cut = cut[:last_space]
+    return cut.rstrip(" ,;:-/(") + "..."
+
+
 def render_table_rows(repos: list[dict], lang: str) -> list[str]:
     """Render Markdown table rows for a list of repository groups."""
     rows = []
@@ -158,9 +172,7 @@ def render_table_rows(repos: list[dict], lang: str) -> list[str]:
         stars_str = format_stars(repo_info["stars"])
         prs = repo_info["prs"]
         latest_pr = prs[0]
-        title = latest_pr["title"].strip()
-        if len(title) > 58:
-            title = title[:55] + "..."
+        title = truncate_title(latest_pr["title"])
         url = latest_pr["url"]
 
         pr_count = len(prs)
@@ -219,11 +231,11 @@ def generate_markdown(all_external_prs: list[dict], lang: str = "en") -> str:
     lines = []
     if lang == "zh":
         lines.append(
-            f"> 📊 累计向 **{meaningful_repo_count} 个外部开源项目** 贡献了 **{meaningful_pr_count} 个已合并 PR**（不含列表收录类 PR）。"
+            f"> 📊 累计向 **{meaningful_repo_count} 个外部开源项目** 贡献了 **{meaningful_pr_count} 个已合并 PR**。"
         )
     else:
         lines.append(
-            f"> 📊 Contributed **{meaningful_pr_count} merged pull requests** across **{meaningful_repo_count} open-source repositories** (code & docs)."
+            f"> 📊 Contributed **{meaningful_pr_count} merged pull requests** across **{meaningful_repo_count} open-source repositories**."
         )
     lines.append("")
 
