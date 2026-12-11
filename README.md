@@ -69,5 +69,5 @@
 <br />
 
 <p align="center">
-  <sub>📫 <a href="mailto:igodu.love@gmail.com">igodu.love@gmail.com</a> · <a href="https://x.com/urzeyeVirgo">X (@urzeyeVirgo)</a> · <a href="https://ophel.app">ophel.app</a></sub>
+  <sub>📫 <a href="mailto:igodu.love@gmail.com">igodu.love@gmail.com</a> · <a href="https://x.com/urzeyeVirgo">X (@urzeyeVirgo)</a></sub>
 </p>
