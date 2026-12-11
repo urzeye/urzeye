@@ -68,5 +68,5 @@
 <br />
 
 <p align="center">
-  <sub>📫 <a href="mailto:igodu.love@gmail.com">igodu.love@gmail.com</a> · <a href="https://x.com/urzeyeVirgo">X (@urzeyeVirgo)</a></sub>
+  <sub>📫 <a href="mailto:igodu.love@gmail.com">igodu.love@gmail.com</a> · <a href="https://x.com/urzeyeVirgo">X (@urzeyeVirgo)</a> · <a href="https://discord.com/users/1145180016141934602">Discord (@urzeye)</a></sub>
 </p>
