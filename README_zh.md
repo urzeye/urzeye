@@ -30,12 +30,12 @@
 ## 🌟 开源贡献
 
 <!-- PR_START -->
-> 📊 累计向 **7 个外部开源项目** 贡献了 **94 个已合并 PR**。
+> 📊 累计向 **7 个外部开源项目** 贡献了 **102 个已合并 PR**。
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.4k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.4k | [slider: Keep max reachable off the step grid and read...](https://github.com/longbridge/nsh/pull/5372) *（另有 41 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.4k | [calendar: Release day grid focus state when leaving day...](https://github.com/longbridge/nsh/pull/5667) *（另有 49 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
 | [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.2k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *（另有 38 个 PR）* |
 
