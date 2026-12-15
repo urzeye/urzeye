@@ -27,14 +27,14 @@
 ## 🌟 Open Source Contributions
 
 <!-- PR_START -->
-> 📊 Contributed **121 merged pull requests** across **7 open-source repositories**.
+> 📊 Contributed **130 merged pull requests** across **7 open-source repositories**.
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.4k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.5k | [bundler: Preserve non-ASCII whitespace in multiline JSX...](https://github.com/longbridge/nsh/pull/5956) *(+68 more)* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.5k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.6k | [tui: Preserve line start offset when clamping empty lines](https://github.com/longbridge/nsh/pull/6106) *(+77 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.2k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *(+38 more)* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.3k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *(+38 more)* |
 
 <details>
 <summary>More open-source contributions (+3 more)</summary>
