@@ -31,8 +31,8 @@
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.5k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.8k | [js: Emit one replacement character for a trailing...](https://github.com/longbridge/nsh/pull/6246) *(+86 more)* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.6k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 4.9k | [js: Emit one replacement character for a trailing...](https://github.com/longbridge/nsh/pull/6246) *(+86 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
 | [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.3k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *(+38 more)* |
 
