@@ -30,13 +30,13 @@
 ## 🌟 开源贡献
 
 <!-- PR_START -->
-> 📊 累计向 **7 个外部开源项目** 贡献了 **162 个已合并 PR**。
+> 📊 累计向 **7 个外部开源项目** 贡献了 **166 个已合并 PR**。
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.6k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.3k | [color_picker: Cancel drags and drop focus when...](https://github.com/longbridge/nsh/pull/7036) *（另有 109 个 PR）* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.3k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *（另有 38 个 PR）* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.7k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.4k | [shortcut_input: Blur and stop suspending shortcuts when...](https://github.com/longbridge/nsh/pull/7113) *（另有 113 个 PR）* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.4k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *（另有 38 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
 
 <details>
@@ -44,8 +44,8 @@
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 620 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
-| [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 590 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 623 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 589 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 
 </details>
