@@ -30,13 +30,13 @@
 ## 🌟 开源贡献
 
 <!-- PR_START -->
-> 📊 累计向 **7 个外部开源项目** 贡献了 **166 个已合并 PR**。
+> 📊 累计向 **7 个外部开源项目** 贡献了 **174 个已合并 PR**。
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.7k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.4k | [shortcut_input: Blur and stop suspending shortcuts when...](https://github.com/longbridge/nsh/pull/7113) *（另有 113 个 PR）* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.4k | [fix(core): expose per-model effortOptions for WorkBuddy...](https://github.com/flyhero/antumi/pull/434) *（另有 38 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.4k | [cli: Update Cargo.lock after rewriting nsh rev pins in...](https://github.com/longbridge/nsh/pull/7238) *（另有 120 个 PR）* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.4k | [feat: allow selecting projects in antumi_team_dispatch](https://github.com/flyhero/antumi/pull/687) *（另有 39 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
 
 <details>
