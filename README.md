@@ -27,13 +27,13 @@
 ## 🌟 Open Source Contributions
 
 <!-- PR_START -->
-> 📊 Contributed **174 merged pull requests** across **7 open-source repositories**.
+> 📊 Contributed **203 merged pull requests** across **7 open-source repositories**.
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.7k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.4k | [cli: Update Cargo.lock after rewriting nsh rev pins in...](https://github.com/longbridge/nsh/pull/7238) *(+120 more)* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.4k | [feat: allow selecting projects in antumi_team_dispatch](https://github.com/flyhero/antumi/pull/687) *(+39 more)* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.8k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.5k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.4k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *(+50 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
 
 <details>
@@ -41,7 +41,7 @@
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 623 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 624 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 | [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 589 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 
