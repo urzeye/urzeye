@@ -35,7 +35,7 @@
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
 | [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 86.8k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.5k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *（另有 138 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.6k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *（另有 138 个 PR）* |
 | [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.4k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *（另有 50 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
 
