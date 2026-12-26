@@ -44,7 +44,7 @@
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 624 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 623 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 | [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 589 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 
