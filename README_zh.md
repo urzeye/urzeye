@@ -34,9 +34,9 @@
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 87.0k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.7k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *（另有 138 个 PR）* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.5k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *（另有 50 个 PR）* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 87.4k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *（另有 4 个 PR）* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.9k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *（另有 138 个 PR）* |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.6k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *（另有 50 个 PR）* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *（另有 4 个 PR）* |
 
 <details>
@@ -44,7 +44,7 @@
 
 | 项目 | Stars | 代表贡献 |
 |:---|:---:|:---|
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 625 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 626 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 | [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 589 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 
