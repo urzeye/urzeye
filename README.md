@@ -31,8 +31,8 @@
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 87.4k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 5.9k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 87.7k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 6.0k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
 | [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.6k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *(+50 more)* |
 | [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
 
