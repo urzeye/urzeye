@@ -27,21 +27,22 @@
 ## 🌟 Open Source Contributions
 
 <!-- PR_START -->
-> 📊 Contributed **203 merged pull requests** across **7 open-source repositories**.
+> 📊 Contributed **204 merged pull requests** across **8 open-source repositories**.
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 87.7k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 6.0k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
-| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.6k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *(+50 more)* |
-| [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 88.1k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 6.1k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
+| [**KettuAI/Kettu**](https://github.com/KettuAI/Kettu) | ⭐ 4.0k | [feat(composer): show quota in agent rail tooltip](https://github.com/KettuAI/Kettu/pull/14321) |
+| [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.7k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *(+50 more)* |
 
 <details>
-<summary>More open-source contributions (+3 more)</summary>
+<summary>More open-source contributions (+4 more)</summary>
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 626 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
+| [**yukkcat/gemini-business2api**](https://github.com/yukkcat/gemini-business2api) | ⭐ 1.3k | [feat: Docker 支持有头模式浏览器 (Xvfb)](https://github.com/yukkcat/gemini-business2api/pull/37) *(+4 more)* |
+| [**uu201/character-arc**](https://github.com/uu201/character-arc) | ⭐ 627 | [ci(release): 跨平台构建工作流与自动发布](https://github.com/uu201/character-arc/pull/11) |
 | [**baomidou/generator**](https://github.com/baomidou/generator) | ⭐ 589 | [feat(mybatis-plus-generator): 新增ClickHouse字段类型转换](https://github.com/baomidou/generator/pull/112) |
 | [**chinabugotech/hutool-site**](https://github.com/chinabugotech/hutool-site) | ⭐ 136 | [docs:fix(extra/模板引擎): 修复模板引擎封装文中的示例代码路径错误](https://github.com/chinabugotech/hutool-site/pull/5) |
 
