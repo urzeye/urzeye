@@ -31,9 +31,9 @@
 
 | Organization / Project | Stars | Key Contribution |
 |:---|:---:|:---|
-| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 88.1k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
-| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 6.1k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
-| [**KettuAI/Kettu**](https://github.com/KettuAI/Kettu) | ⭐ 4.0k | [feat(composer): show quota in agent rail tooltip](https://github.com/KettuAI/Kettu/pull/14321) |
+| [**bytedance/deer-flow**](https://github.com/bytedance/deer-flow) | ⭐ 88.5k | [fix(gateway): load provisioner probe TLS context off...](https://github.com/bytedance/deer-flow/pull/9083) *(+4 more)* |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh) | ⭐ 6.2k | [command: Clear root focus when switching to searchable](https://github.com/longbridge/nsh/pull/7809) *(+138 more)* |
+| [**KettuAI/Kettu**](https://github.com/KettuAI/Kettu) | ⭐ 4.1k | [feat(composer): show quota in agent rail tooltip](https://github.com/KettuAI/Kettu/pull/14321) |
 | [**flyhero/antumi**](https://github.com/flyhero/antumi) | ⭐ 1.7k | [fix(desktop): report empty team and member names...](https://github.com/flyhero/antumi/pull/755) *(+50 more)* |
 
 <details>
